@@ -17,40 +17,153 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Troca de Voltagem de 220v para 110v",
-  "description": "Conversão elétrica segura com Milton Ramos, eletricista com +30 anos de experiência na Baixada Santista. Atendimento ágil no Gonzaga e região.",
-  "provider": {
-    "@type": "Electrician",
-    "name": "Eletricista em Santos",
-    "url": "https://www.eletricistasantos.com/",
-    "telephone": "+55-13-99174-6134",
-    "founder": {
-      "@type": "Person",
-      "name": "Milton Ramos"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.eletricistasantos.com/realizamos/troca-voltagem",
+      "name": "Eletricista em Santos - Troca de Voltagem de 220v para 110v",
+      "description": "Conversão elétrica segura com Milton Ramos, eletricista com +30 anos de experiência na Baixada Santista. Atendimento ágil no Gonzaga e região.",
+      "inLanguage": "pt-BR"
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Floriano Peixoto, 99 - Gonzaga",
-      "addressLocality": "Santos",
-      "addressRegion": "SP",
-      "addressCountry": "BR"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.eletricistasantos.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://www.eletricistasantos.com/realizamos/instalador-ventilador"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Troca de Voltagem de 220v para 110v",
+          "item": "https://www.eletricistasantos.com/realizamos/troca-voltagem"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.eletricistasantos.com/realizamos/troca-voltagem",
+      "name": "Troca de Voltagem de 220v para 110v",
+      "serviceType": "Troca de Voltagem de 220v para 110v",
+      "description": "Conversão elétrica segura com Milton Ramos, eletricista com +30 anos de experiência na Baixada Santista. Atendimento ágil no Gonzaga e região.",
+      "provider": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Place",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Place",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Place",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Place",
+          "name": "Embaré"
+        },
+        {
+          "@type": "Place",
+          "name": "Campo Grande"
+        },
+        {
+          "@type": "Place",
+          "name": "Marapé"
+        },
+        {
+          "@type": "Place",
+          "name": "Vila Belmiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Aparecida"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "bestRating": "5",
+        "reviewCount": "125"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a voltagem padrão em Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A tensão padrão fornecida pela concessionária em Santos é 220V (sistema bifásico 220V/127V). Por isso, ao trazer eletrodomésticos 110V (127V) de outras cidades, é necessário adaptar o circuito elétrico do imóvel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é feita a mudança da tomada de 220V para 110V?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No quadro de disjuntores, o eletricista identifica o circuito da tomada desejada, desconecta uma das fases e a liga ao barramento do cabo neutro, mantendo a outra fase conectada ao disjuntor. Se o cabo neutro não estiver passado até o quadro, fazemos a passagem a partir do padrão de entrada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vale mais a pena trocar a voltagem da tomada ou usar transformador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trocar a voltagem da tomada é mais seguro e econômico. Autotransformadores geram perda contínua de energia (aumentando a conta de luz), aquecem, ocupam espaço e podem queimar se o aparelho tiver pico de partida alto, como geladeiras e máquinas de lavar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa a troca de voltagem em Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O valor médio varia entre R$ 280,00 e R$ 500,00 para conversões simples de circuitos, dependendo da estrutura do quadro de disjuntores e da necessidade de passagem de cabo neutro. Envie uma foto do seu quadro pelo WhatsApp para receber uma estimativa precisa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso ligar um chuveiro 220V em 110V?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Embora não queime a resistência, não é recomendado. O chuveiro perderá cerca de 75% da potência térmica, esquentando muito pouco a água. O ideal é manter o circuito do chuveiro em 220V dedicado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como confirmar a voltagem de uma tomada antes de ligar um aparelho?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilize um multímetro digital, identificador de tensão ou caneta teste. Em imóveis recém-alugados ou comprados em Santos, nunca confie apenas na cor ou etiqueta antiga da tomada sem testar antes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a voltagem das cidades vizinhas na Baixada Santista?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segundo os dados oficiais da ANEEL, a distribuição na região funciona assim: 220V: Santos e Cubatão. 127V (110V): São Vicente, Guarujá, Praia Grande, Itanhaém, Mongaguá e Peruíbe."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Santos",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  },
-  "url": "https://www.eletricistasantos.com/realizamos/troca-voltagem",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "125"
-  },
-  "inLanguage": "pt-BR"
+  ]
 }
 </script>
 </head>
