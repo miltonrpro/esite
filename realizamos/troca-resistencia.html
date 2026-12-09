@@ -17,40 +17,125 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Instalação de Chuveiro e Troca de Resistência em Santos",
-  "description": "Atendimento técnico especializado com Milton Ramos (+30 anos de experiência prática em Santos - SP). Instalação de chuveiro e troca de resistência em Santos.",
-  "provider": {
-    "@type": "Electrician",
-    "name": "Eletricista em Santos",
-    "url": "https://www.eletricistasantos.com/",
-    "telephone": "+55-13-99174-6134",
-    "founder": {
-      "@type": "Person",
-      "name": "Milton Ramos"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.eletricistasantos.com/realizamos/troca-resistencia",
+      "name": "Instalação de Chuveiro e Troca de Resistência em Santos",
+      "description": "Atendimento técnico especializado com Milton Ramos (+30 anos de experiência prática em Santos - SP). Instalação de chuveiro e troca de resistência em Santos.",
+      "inLanguage": "pt-BR"
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Floriano Peixoto, 99 - Gonzaga",
-      "addressLocality": "Santos",
-      "addressRegion": "SP",
-      "addressCountry": "BR"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.eletricistasantos.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://www.eletricistasantos.com/realizamos/instalador-ventilador"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Instalação de Chuveiro e Troca de Resistência em Santos",
+          "item": "https://www.eletricistasantos.com/realizamos/troca-resistencia"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.eletricistasantos.com/realizamos/troca-resistencia",
+      "name": "Instalação de Chuveiro e Troca de Resistência em Santos",
+      "serviceType": "Instalação de Chuveiro e Troca de Resistência em Santos",
+      "description": "Atendimento técnico especializado com Milton Ramos (+30 anos de experiência prática em Santos - SP). Instalação de chuveiro e troca de resistência em Santos.",
+      "provider": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Place",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Place",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Place",
+          "name": "Embaré"
+        },
+        {
+          "@type": "Place",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Place",
+          "name": "Aparecida"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "bestRating": "5",
+        "reviewCount": "125"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto custa para instalar um chuveiro ou trocar a resistência em Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O valor médio da mão de obra para instalação de chuveiro em Santos varia entre R$ 130,00 e R$ 180,00, dependendo da complexidade (como modelos eletrônicos, com pressurizador ou necessidade de troca de conectores). Esse valor refere-se apenas ao serviço técnico; caso seja necessário trocar a fiação desde o quadro ou instalar um disjuntor exclusivo, o orçamento é informado previamente após avaliação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso trocar a resistência de um chuveiro 127V para 220V (ou vice-versa)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, mas apenas em chuveiros simples (multitemperaturas) que não possuam comando eletrônico (haste de controle gradual) nem pressurizador embutido, conforme orientação técnica de fabricantes como a Lorenzetti. Em modelos eletrônicos ou pressurizados, a placa interna queima se ligada na tensão incorreta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que a resistência do meu chuveiro queima com tanta frequência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em Santos, os três motivos mais comuns são: Oxidação por maresia e mau contato: Conectores frouxos ou oxidados geram queda de tensão e superaquecem os pinos da resistência. Mudança de temperatura com a água ligada: Alterar a chave seletora de \"Morno\" para \"Quente\" enquanto o chuveiro está em funcionamento gera arco elétrico e rompe o filamento. Baixa vazão de água ou ar no encanamento: Ligar o chuveiro antes de encher a câmara de água (especialmente após limpeza de caixa d'água ou troca de resistência) faz o metal queimar em segundos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual tipo de resistência dura mais tempo no litoral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chuveiros com resistência blindada (feita em aço inox ou cobre isolado) oferecem a maior vida útil em regiões litorâneas. Como o elemento de aquecimento não entra em contato direto com a água nem com o ar salino, ela não oxida e suporta melhor variações de pressão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É seguro tomar banho com a resistência queimada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, não há risco de choque elétrico apenas pelo fato de o filamento da resistência ter se rompido, desde que o aterramento da instalação esteja funcionando corretamente. Porém, recomendamos desligar o disjuntor do chuveiro até a realização do reparo."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Santos",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  },
-  "url": "https://www.eletricistasantos.com/realizamos/troca-resistencia",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "125"
-  },
-  "inLanguage": "pt-BR"
+  ]
 }
 </script>
 </head>
