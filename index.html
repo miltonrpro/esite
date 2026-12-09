@@ -17,29 +17,177 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Electrician",
-  "name": "Eletricista em Santos",
-  "description": "Diagnóstico e reparos dentro da norma NBR 5410, com orçamento transparente. Eletricista em Santos, +30 anos de experiência. 4,8/5, +125 avaliações.",
-  "url": "https://www.eletricistasantos.com/",
-  "telephone": "+55-13-99174-6134",
-  "founder": {
-    "@type": "Person",
-    "name": "Milton Ramos"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Av. Floriano Peixoto, 99 - Gonzaga",
-    "addressLocality": "Santos",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "125"
-  },
-  "inLanguage": "pt-BR"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.eletricistasantos.com/#website",
+      "url": "https://www.eletricistasantos.com/",
+      "name": "Eletricista em Santos",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://www.eletricistasantos.com/",
+      "name": "Milton Ramos — Eletricista em Santos | Residencial",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://www.eletricistasantos.com/#website"
+      },
+      "about": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      }
+    },
+    {
+      "@type": "Electrician",
+      "@id": "https://www.eletricistasantos.com/#eletricista",
+      "name": "Eletricista em Santos",
+      "description": "Diagnóstico e reparos dentro da norma NBR 5410, com orçamento transparente. Eletricista em Santos, +30 anos de experiência. 4,8/5, +125 avaliações.",
+      "url": "https://www.eletricistasantos.com/",
+      "telephone": "+55-13-99174-6134",
+      "email": "contato@eletricistasantos.com",
+      "image": "https://www.eletricistasantos.com/assets/img/comum/milton-ramos-retrato.jpg",
+      "logo": "https://www.eletricistasantos.com/assets/img/inicio/banner-1.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Mal. Floriano Peixoto, 99 - Gonzaga",
+        "addressLocality": "Santos",
+        "addressRegion": "SP",
+        "postalCode": "11060-301",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.96721,
+        "longitude": -46.33638
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Avenida+Marechal+Floriano+Peixoto%2C+99%2C+Gonzaga%2C+Santos+-+SP%2C+11060-301",
+      "paymentAccepted": [
+        "Pix",
+        "Dinheiro",
+        "Cartão de crédito",
+        "Cartão de débito"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/eletricista_em_santos"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "bestRating": "5",
+        "reviewCount": "125"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Place",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Place",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Place",
+          "name": "Embaré"
+        },
+        {
+          "@type": "Place",
+          "name": "Aparecida"
+        },
+        {
+          "@type": "Place",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Place",
+          "name": "Pompeia"
+        },
+        {
+          "@type": "Place",
+          "name": "José Menino"
+        }
+      ],
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.eletricistasantos.com/#milton-ramos",
+        "name": "Milton Ramos",
+        "jobTitle": "Eletricista Residencial e Responsável Técnico",
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Escola Politécnica Treinasse"
+        },
+        "knowsAbout": [
+          "NBR 5410",
+          "NR-10",
+          "instalações elétricas residenciais",
+          "troca de voltagem 220V para 110V/127V",
+          "aterramento e dispositivo DR",
+          "proteção contra maresia"
+        ],
+        "description": "Mais de 30 anos de experiência na área elétrica e de tecnologia em Santos e na Baixada Santista"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de eletricista em Santos",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "Diagnóstico de disjuntores e sobrecargas"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "Troca de voltagem (220V para 110V)"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Inspeção elétrica residencial (maresia, quadros, fiação, aterramento e DR)"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "Instalação de chuveiros e torneiras elétricas"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Service",
+              "name": "Instalação de ventiladores de teto"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "Service",
+              "name": "Instalação de tomadas, interruptores e luminárias/LED"
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
 </script>
 </head>
