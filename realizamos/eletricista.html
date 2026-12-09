@@ -17,40 +17,177 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Eletricista Profissional em Santos",
-  "description": "Eletricista em Santos com mais de 30 anos de experiência. Serviços com qualidade e segurança: troca de voltagem, ventilador de teto e chuveiro.",
-  "provider": {
-    "@type": "Electrician",
-    "name": "Eletricista em Santos",
-    "url": "https://www.eletricistasantos.com/",
-    "telephone": "+55-13-99174-6134",
-    "founder": {
-      "@type": "Person",
-      "name": "Milton Ramos"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.eletricistasantos.com/realizamos/eletricista",
+      "name": "Eletricista Residencial em Santos | Eletricista Perto de Mim",
+      "description": "Eletricista em Santos com mais de 30 anos de experiência. Serviços com qualidade e segurança: troca de voltagem, ventilador de teto e chuveiro.",
+      "inLanguage": "pt-BR"
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Floriano Peixoto, 99 - Gonzaga",
-      "addressLocality": "Santos",
-      "addressRegion": "SP",
-      "addressCountry": "BR"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.eletricistasantos.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://www.eletricistasantos.com/realizamos/instalador-ventilador"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eletricista Profissional em Santos",
+          "item": "https://www.eletricistasantos.com/realizamos/eletricista"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.eletricistasantos.com/realizamos/eletricista",
+      "name": "Eletricista Profissional em Santos",
+      "serviceType": "Eletricista Profissional em Santos",
+      "description": "Eletricista em Santos com mais de 30 anos de experiência. Serviços com qualidade e segurança: troca de voltagem, ventilador de teto e chuveiro.",
+      "provider": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Place",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Place",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Place",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Place",
+          "name": "Embaré"
+        },
+        {
+          "@type": "Place",
+          "name": "Campo Grande"
+        },
+        {
+          "@type": "Place",
+          "name": "José Menino"
+        },
+        {
+          "@type": "Place",
+          "name": "Aparecida"
+        },
+        {
+          "@type": "Place",
+          "name": "Vila Belmiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Encruzilhada"
+        },
+        {
+          "@type": "Place",
+          "name": "Marapé"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "bestRating": "5",
+        "reviewCount": "125"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Em quais bairros de Santos vocês realizam atendimento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atendemos em Santos os bairros: Gonzaga, Boqueirão, Ponta da Praia, Embaré, Campo Grande, José Menino, Aparecida, Vila Belmiro, Encruzilhada e Marapé."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para realizar a troca de um quadro de disjuntores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A substituição ou reorganização completa de um quadro de disjuntores residencial costuma levar entre 2 e 5 horas, a depender do número de circuitos e do estado da fiação existente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É preciso trocar a fiação da casa para mudar a voltagem de 220V para 110V (ou vice-versa)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da bitola (espessura) dos cabos atuais e da potência do equipamento que será ligado. Em muitos casos, é possível fazer a readequação no quadro elétrico, mas realizamos uma vistoria prévia para garantir que os condutores suportem a corrente com total segurança."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês fazem instalação de ventilador de teto com controle remoto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, instalamos ventiladores de teto de todas as principais marcas (Aliseu, Arno, Hunter Fan, Spirit, Tron, entre outras), tanto com acionamento por chave de parede tradicional quanto por controle remoto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os serviços seguem as normas de segurança elétricas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Todos os serviços de instalação e manutenção são executados rigorosamente de acordo com as diretrizes da norma técnica NBR 5410 (instalações elétricas de baixa tensão), utilizando materiais adequados e resistentes à maresia típica de Santos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a solicitação de orçamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O orçamento inicial pode ser solicitado gratuitamente via WhatsApp. Basta enviar uma mensagem detalhando o serviço ou o problema que você está enfrentando no imóvel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês cobram taxa de visita para orçamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para serviços simples, enviamos uma estimativa gratuita pelo WhatsApp mediante fotos ou vídeos. Caso seja necessária visita técnica presencial para diagnóstico com instrumentos, informamos o valor previamente — e, se o serviço for aprovado, o valor da visita é abatido do total."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são as formas de pagamento e vocês emitem Nota Fiscal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aceitamos Pix, dinheiro e cartões de crédito e débito (com opção de parcelamento). Emitimos Nota Fiscal (NF-e) e recibo de garantia para residências, condomínios e empresas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os serviços têm garantia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Todos os serviços possuem garantia legal de 3 meses sobre a mão de obra executada, assegurando total tranquilidade após o atendimento."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Santos",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  },
-  "url": "https://www.eletricistasantos.com/realizamos/eletricista",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "125"
-  },
-  "inLanguage": "pt-BR"
+  ]
 }
 </script>
 </head>
