@@ -17,26 +17,57 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Torneira Elétrica Gasta Muita Energia?",
-  "description": "A torneira elétrica não é a vilã da sua conta de luz. Veja os modelos mais econômicos, como calcular o consumo real e como gastar menos energia.",
-  "image": "https://www.eletricistasantos.com/assets/img/torneira-eletrica-gasta-menos-energia/torneira-kaltrane-innova-inox-display.jpg",
-  "author": {
-    "@type": "Person",
-    "name": "Milton Ramos"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Eletricista em Santos",
-    "url": "https://www.eletricistasantos.com/",
-    "logo": "https://www.eletricistasantos.com/assets/img/inicio/banner-1.png"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://www.eletricistasantos.com/blog/torneira-eletrica/torneira-eletrica-gasta-menos-energia"
-  },
-  "inLanguage": "pt-BR",
-  "dateModified": "2026-10-04"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Torneira Elétrica Gasta Muita Energia?",
+      "description": "A torneira elétrica não é a vilã da sua conta de luz. Veja os modelos mais econômicos, como calcular o consumo real e como gastar menos energia.",
+      "image": "https://www.eletricistasantos.com/assets/img/torneira-eletrica-gasta-menos-energia/torneira-kaltrane-innova-inox-display.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.eletricistasantos.com/#milton-ramos",
+        "name": "Milton Ramos"
+      },
+      "publisher": {
+        "@type": "Electrician",
+        "@id": "https://www.eletricistasantos.com/#eletricista",
+        "name": "Eletricista em Santos",
+        "url": "https://www.eletricistasantos.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.eletricistasantos.com/assets/img/inicio/banner-1.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.eletricistasantos.com/blog/torneira-eletrica/torneira-eletrica-gasta-menos-energia"
+      },
+      "dateModified": "2026-10-04"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.eletricistasantos.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.eletricistasantos.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Torneira Elétrica Gasta Muita Energia?",
+          "item": "https://www.eletricistasantos.com/blog/torneira-eletrica/torneira-eletrica-gasta-menos-energia"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
