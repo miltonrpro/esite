@@ -17,40 +17,153 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Instalador de Ventilador de Teto em Santos",
-  "description": "Instalação e conserto rápido de ventilador de teto no Gonzaga, Boqueirão, Embaré e Ponta da Praia com Milton Ramos (+30 anos de experiência).",
-  "provider": {
-    "@type": "Electrician",
-    "name": "Eletricista em Santos",
-    "url": "https://www.eletricistasantos.com/",
-    "telephone": "+55-13-99174-6134",
-    "founder": {
-      "@type": "Person",
-      "name": "Milton Ramos"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.eletricistasantos.com/realizamos/instalador-ventilador",
+      "name": "Instalador de Ventilador de Teto em Santos | Eletricista",
+      "description": "Instalação e conserto rápido de ventilador de teto no Gonzaga, Boqueirão, Embaré e Ponta da Praia com Milton Ramos (+30 anos de experiência).",
+      "inLanguage": "pt-BR"
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. Floriano Peixoto, 99 - Gonzaga",
-      "addressLocality": "Santos",
-      "addressRegion": "SP",
-      "addressCountry": "BR"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.eletricistasantos.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://www.eletricistasantos.com/realizamos/instalador-ventilador"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Instalador de Ventilador de Teto em Santos",
+          "item": "https://www.eletricistasantos.com/realizamos/instalador-ventilador"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.eletricistasantos.com/realizamos/instalador-ventilador",
+      "name": "Instalador de Ventilador de Teto em Santos",
+      "serviceType": "Instalador de Ventilador de Teto em Santos",
+      "description": "Instalação e conserto rápido de ventilador de teto no Gonzaga, Boqueirão, Embaré e Ponta da Praia com Milton Ramos (+30 anos de experiência).",
+      "provider": {
+        "@id": "https://www.eletricistasantos.com/#eletricista"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santos"
+        },
+        {
+          "@type": "Place",
+          "name": "Gonzaga"
+        },
+        {
+          "@type": "Place",
+          "name": "Ponta da Praia"
+        },
+        {
+          "@type": "Place",
+          "name": "Embaré"
+        },
+        {
+          "@type": "Place",
+          "name": "Boqueirão"
+        },
+        {
+          "@type": "Place",
+          "name": "Aparecida"
+        },
+        {
+          "@type": "Place",
+          "name": "Campo Grande"
+        },
+        {
+          "@type": "Place",
+          "name": "Marapé"
+        },
+        {
+          "@type": "Place",
+          "name": "Vila Belmiro"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "bestRating": "5",
+        "reviewCount": "125"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Preciso comprar o capacitor antes da visita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Se você enviar uma foto do modelo do ventilador ou da chave de parede pelo WhatsApp, já identificamos a peça exata e podemos levar o componente novo para resolver tudo em uma única visita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva a instalação de um ventilador de teto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em condições normais a instalação completa leva em média de 50 minutos a 1 hora e meia. O tempo pode variar conforme a complexidade da montagem do aparelho (como modelos com lustre ou controle remoto). Caso seja necessário refazer emendas, passar fiação nova ou reforçar a fixação, o prazo é informado antes do início do serviço."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso instalar qualquer kit de controle remoto universal no meu ventilador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, mas antes da instalação é preciso verificar a tensão da rede (127V ou 220V), o tipo de motor (comum ou inverter/DC) e se há espaço na canopla para alojar o receptor sem esmagar os fios. Se você já tiver o ventilador, envie uma foto da etiqueta ou do modelo pelo WhatsApp para confirmarmos o kit compatível antes da visita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês instalam ventilador de teto em varanda gourmet ou sacada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, realizamos a instalação em varandas e áreas cobertas, mas com alguns cuidados técnicos essenciais para Santos. Por conta da maresia e da umidade, recomendamos aparelhos com pás de plástico (ABS ou policarbonato) ou materiais tratados contra corrosão, já que pás de madeira ou MDF costumam empenar e descascar rápido no litoral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de garantia da instalação ou reparo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todos os serviços executados contam com garantia padrão de 3 meses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são as formas de pagamento aceitas e vocês emitem Nota Fiscal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aceitamos Pix, dinheiro e cartões de débito ou crédito. Emitimos Nota Fiscal de serviço (NFS-e) para residências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês cobram taxa de visita para orçamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para instalações padrão, passamos o valor fechado pelo WhatsApp com base no modelo do aparelho. Em casos de manutenção que exijam diagnóstico presencial com instrumentos, informamos previamente qualquer taxa de deslocamento, que é abatida caso você aprove o serviço."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Santos",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  },
-  "url": "https://www.eletricistasantos.com/realizamos/instalador-ventilador",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "125"
-  },
-  "inLanguage": "pt-BR"
+  ]
 }
 </script>
 </head>
