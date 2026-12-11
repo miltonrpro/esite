@@ -481,7 +481,8 @@ ul.quadrado li::marker { color: var(--azul); }
 .link-afiliado { font-weight: 700; }
 
 /* ------------------------------------------------------------------ Tabelas */
-/* Única <table> do site: blog/geladeira/geladeira-hq.html (tabela de consumo).
+/* Tabelas do site: blog/geladeira/geladeira-hq.html (tabela de consumo) e
+   index.html (tabela de preços de referência).
    O wrapper .tabela-rolavel dá rolagem horizontal em telas estreitas; a
    min-width mantém a largura natural da tabela (~520 px) em vez de espremê-la. */
 .tabela-rolavel { overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -528,6 +529,9 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   margin-top: 8px;
 }
 .servico h3 { margin-bottom: 0.4em; }
+/* Card de serviço como link (home): o artigo inteiro leva à página do serviço */
+.servico-link { display: block; color: inherit; text-decoration: none; }
+.servico-link:hover h3, .servico-link:focus-visible h3 { text-decoration: underline; }
 
 /* Mural "Antes e Depois" (fase 7): 3 fotos lado a lado no desktop */
 .mural-antes-depois {
