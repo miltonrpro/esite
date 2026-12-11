@@ -336,6 +336,10 @@
   ]
 }
 </script>
+<style>
+/* Legendas alinhadas com a imagem (400px centralizada) — ajuste local; style.css intacto. */
+.servico:not(.card-servico) figcaption { width: 400px; max-width: 100%; margin: 8px auto 0; text-align: left; }
+</style>
 </head>
 <body class="page-servico">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -345,7 +349,7 @@
     <nav class="main-nav" aria-label="Navegação principal">
       <ul>
         <li class="has-submenu">
-          <a href="../realizamos/instalador-ventilador.html" aria-haspopup="true" aria-expanded="false">Serviços</a>
+          <button type="button" class="menu-pai" aria-haspopup="true" aria-expanded="false">Serviços</button>
           <ul class="submenu">
             <li><a href="../realizamos/eletricista.html">Eletricista Residencial</a></li>
             <li><a href="../realizamos/instalador-ventilador.html">Instalador de Ventilador</a></li>
@@ -382,17 +386,19 @@
     <div class="servicos">
       <article class="servico">
         <figure>
-          <picture><source type="image/webp" srcset="../assets/img/troca-resistencia/chuveiro-lorenzetti-instalado-480w.webp 480w, ../assets/img/troca-resistencia/chuveiro-lorenzetti-instalado.webp 720w" sizes="(max-width: 480px) 480px, 800px"><img src="../assets/img/troca-resistencia/chuveiro-lorenzetti-instalado.jpg" alt="Chuveiro Lorenzetti instalado em Santos" width="720" height="720" loading="lazy" decoding="async"></picture>
-          <figcaption>Chuveiro Lorenzetti instalado em Santos</figcaption>
+          <picture><source type="image/webp" srcset="../assets/img/resistencia-chuveiro-queimando/instalacao-chuveiro-lorenzetti-advanced-480w.webp 480w, ../assets/img/resistencia-chuveiro-queimando/instalacao-chuveiro-lorenzetti-advanced.webp 720w" sizes="(max-width: 480px) 480px, 800px"><img src="../assets/img/resistencia-chuveiro-queimando/instalacao-chuveiro-lorenzetti-advanced.jpg" alt="Instalação de chuveiro Lorenzetti Advanced com ligação direta por conectores Wago em Santos" width="720" height="720" loading="lazy" decoding="async"></picture>
+          <figcaption>Instalação de chuveiro Lorenzetti Advanced com conectores Wago</figcaption>
         </figure>
       </article>
     </div>
   </div>
   <div class="prose">
     <h3>Como realizamos a instalação completa com segurança:</h3>
-    <p><strong>Conexões de Alta Carga:</strong> Utilizamos conectores apropriados (como conectores Wago ou de porcelana/sindal dimensionados para a amperagem do aparelho), eliminando o risco de superaquecimento.</p>
-    <p><strong>Verificação do Quadro Elétrico:</strong> Conferimos se o disjuntor suporta a potência (Watts) do novo chuveiro e verificamos o aterramento para <strong>evitar choques no registro</strong>.</p>
-    <p><strong>Vedação e Pressão:</strong> Ajustamos a vedação hidráulica (veda-rosca) e testamos a vazão de água para impedir que a <strong>resistência queime no primeiro uso</strong>.</p>
+    <ul class="quadrado quadro-diferenciais">
+      <li><strong>Conexões de Alta Carga:</strong> Utilizamos conectores apropriados (como conectores Wago ou de porcelana/sindal dimensionados para a amperagem do aparelho), eliminando o risco de superaquecimento.</li>
+      <li><strong>Verificação do Quadro Elétrico:</strong> Conferimos se o disjuntor suporta a potência (Watts) do novo chuveiro e verificamos o aterramento para <strong>evitar choques no registro</strong>.</li>
+      <li><strong>Vedação e Pressão:</strong> Ajustamos a vedação hidráulica (veda-rosca) e testamos a vazão de água para impedir que a <strong>resistência queime no primeiro uso</strong>.</li>
+    </ul>
     <div class="prose">
       <h3>Infraestrutura Necessária: Chuveiro Comum x Chuveiro Eletrônico Pressurizado</h3>
       <p>A diferença está na potência: modelos eletrônicos e pressurizados pedem <strong>fiação mais grossa</strong> e disjuntor exclusivo. Valores de referência para rede 220V, conforme os artigos do site; a bitola e o disjuntor exatos dependem da potência do modelo e da distância até o quadro, e são confirmados na avaliação antes do serviço.</p>
@@ -411,6 +417,7 @@
       </table>
     </div>
   </div>
+    <p class="cta-centro"><a target="_blank" class="btn btn-whatsapp" href="https://wa.me/5513991746134?text=Ol%C3%A1!%20Encontrei%20seu%20site%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento" rel="noopener">Falar no WhatsApp</a></p>
 </section>
 
 <section class="section">
@@ -431,7 +438,7 @@
     <p>Nos bairros litorâneos de Santos — como Gonzaga, Ponta da Praia, Embaré, Boqueirão e Aparecida —, a combinação da alta salinidade (maresia) com os resíduos minerais da água acelera a <strong>oxidação dos contatos internos do chuveiro</strong>. Muitas vezes, o problema não é apenas a resistência queimada, mas o terminal oxidado que impede a passagem de corrente.</p>
     <p>Realizamos a substituição utilizando resistências originais compatíveis com a voltagem e potência do seu aparelho, acompanhada da limpeza dos contatos internos e medição de corrente elétrica com alicate amperímetro.</p>
     <p>Principais marcas e modelos atendidos:</p>
-    <ul class="quadrado">
+    <ul class="quadrado quadro-porque">
       <li><strong>Lorenzetti:</strong> Advanced, Acqua Duo / Storm, Bella Ducha, Loren Shower, Maxi Ducha e Duo Shower.</li>
       <li><strong>Hydra / Corona:</strong> Optima, Star, Fit, Nd e duchas eletrônicas.</li>
       <li><strong>Fame / Sintex / Zagonel:</strong> Modelos eletrônicos, multitemperaturas e pressurizados.</li>
@@ -443,7 +450,7 @@
   <div class="prose">
     <h2>Por que Contratar o Eletricista Milton Ramos?</h2>
     <p>Procura por um profissional qualificado, pontual e que <strong>resolva o problema na primeira visita</strong>?</p>
-    <ul class="quadrado">
+    <ul class="quadrado quadro-porque">
       <li><strong>Experiência Comprovada:</strong> + de 30 anos de atuação prática prestando <strong>atendimento residencial em Santos</strong>.</li>
       <li><strong>Diagnóstico Transparente:</strong> Avaliação técnica detalhada antes de iniciar qualquer reparo, <strong>sem surpresas no orçamento final</strong>.</li>
       <li><strong>Profissional Treinado:</strong> Uso de instrumentos profissionais para medição de corrente e isolamento, garantindo <strong>total segurança para o seu imóvel</strong>.</li>
