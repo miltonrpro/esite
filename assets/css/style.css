@@ -265,6 +265,9 @@ ul.quadrado li::marker { color: var(--azul); }
 
 .section { padding: var(--espaco-secao) 0; }
 .section + .section { padding-top: 0; }
+/* Respiro menor no fim de uma seção (instalador-ventilador, 2026-12-11):
+   reduz o vazio antes da seção seguinte, mantendo respiro normal. */
+.secao-compacta { padding-bottom: 40px; }
 
 /* Páginas de serviço: títulos centralizados, texto à esquerda (fase 7) */
 .page-servico .prose { text-align: left; }
@@ -340,8 +343,10 @@ ul.quadrado li::marker { color: var(--azul); }
   padding: 8px;
   list-style: none;
 }
-.main-nav .has-submenu:hover .submenu,
-.main-nav .has-submenu:focus-within .submenu { display: block; }
+.main-nav .has-submenu:hover:not(.fechado) .submenu,
+.main-nav .has-submenu:focus-within:not(.fechado) .submenu { display: block; }
+/* .fechado (menu.js): após fechar pelo clique em "Serviços", o :hover/:focus-within
+   não reabre o painel enquanto o mouse continua sobre o link; o mouseleave remove. */
 
 /* Seta do submenu "Serviços" + abertura por clique (mobile/touch) */
 .main-nav .has-submenu > a::after {
@@ -448,6 +453,9 @@ ul.quadrado li::marker { color: var(--azul); }
   overflow: hidden;
 }
 .retrato-hero img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+/* Menos vazio abaixo do retrato do hero (instalador-ventilador, 2026-12-11):
+   a primeira seção após o retrato usa 40px no topo em vez dos 72px padrão. */
+.retrato-hero + .section { padding-top: 40px; }
 
 /* ------------------------------------------------------------------- Botões */
 .btn {
@@ -526,8 +534,11 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   display: grid;
   gap: 56px;
 }
-.servico { text-align: center; }
-.servico figure { margin: 0 0 12px; }
+/* Cards de serviço: texto à esquerda, como o restante do texto e como os
+   .card-servico da página do quadro. O mural "Antes e Depois" mantém o centro. */
+.servicos .servico, .grade-cards .servico { text-align: left; }
+.mural-antes-depois .servico { text-align: center; }
+.servico figure { margin: 0 0 24px; }
 .servico img {
   width: 400px;
   max-width: 100%;
@@ -540,6 +551,9 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   margin-top: 8px;
 }
 .servico h3 { margin-bottom: 0.4em; }
+/* Respiro entre a grade de serviços e o título (h3) da seção seguinte
+   (ex.: legenda da última foto e "Tabela Comparativa" em eletricista.html) */
+.servicos + .prose h3 { margin-top: 24px; }
 /* Card de serviço como link (home): o artigo inteiro leva à página do serviço */
 .servico-link { display: block; color: inherit; text-decoration: none; }
 .servico-link:hover h3, .servico-link:focus-visible h3 { text-decoration: underline; }
@@ -772,7 +786,10 @@ details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
 }
 
 /* ------------------------------------------------------------- Contato final */
+/* Título, parágrafos E botão centralizados: os <p> herdavam o alinhamento à
+   esquerda de .page-servico .prose e o bloco parecia desalinhado. */
 .contato-final { text-align: center; }
+.contato-final .prose p, .contato-final .prose h2 { text-align: center; }
 .contato-final h2 { margin-bottom: 0.5em; }
 
 /* -------------------------------------------------------------------- Rodapé */
