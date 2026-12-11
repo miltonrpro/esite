@@ -580,6 +580,7 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   background: var(--branco);
   border: 1px solid var(--borda-clara);
   border-radius: var(--raio);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   overflow: hidden;
   text-align: left;
 }
