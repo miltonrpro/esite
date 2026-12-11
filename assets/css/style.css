@@ -566,6 +566,45 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   font-size: 0.95rem;
 }
 
+/* Cards de imagem (página quadro-disjuntores-dr-dps, 2026-12-11):
+   grade responsiva + artigo como cartão: imagem no topo, título e
+   descrição dentro do cartão. Só as seções dessa página usam as classes. */
+.grade-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+.card-servico {
+  display: flex;
+  flex-direction: column;
+  background: var(--branco);
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--raio);
+  overflow: hidden;
+  text-align: left;
+}
+.card-servico figure { margin: 0; }
+.card-servico img { width: 100%; margin: 0; border-radius: 0; }
+.card-servico figcaption { padding: 12px 20px 0; text-align: left; }
+.card-servico h3 { padding: 16px 20px 0; margin: 0 0 0.4em; text-align: left; }
+.card-servico p { margin: 0; padding: 0 20px 12px; text-align: left; }
+.card-servico p:last-of-type { padding-bottom: 20px; }
+.card-servico .servico-link { display: flex; flex-direction: column; flex: 1; }
+
+/* Avaliação do Google sem foto (quadro-disjuntores-dr-dps, 2026-12-11):
+   estrelas e data da avaliação dentro do depoimento */
+.depoimento .estrelas {
+  color: var(--amarelo-estrela);
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+}
+.depoimento .depoimento-data {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.ver-todas-avaliacoes { text-align: center; margin-top: 32px; }
+
 /* ------------------------------------------- Faixa escura "Como Contratar" */
 .faixa-escura {
   background-color: var(--azul-faixa);
