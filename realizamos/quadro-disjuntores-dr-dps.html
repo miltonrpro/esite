@@ -344,6 +344,17 @@
   ]
 }
 </script>
+<style>
+/* Especialidades em 3 colunas no desktop (5 cards: 3+2, sem orfao na ultima linha);
+   2 colunas no tablet e 1 no mobile. Regra local: o style.css nao foi alterado. */
+.quadro-especialidades { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1024px) {
+  .quadro-especialidades { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .quadro-especialidades { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body class="page-servico">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -570,7 +581,7 @@
           </figure>
           <h3>Precisa Instalar um Chuveiro Novo?</h3>
           <p>Eletricista especializado em instalação de chuveiro dos principais fabricantes.</p>
-          <p>Serviço completo: dimensionamento de bitola e disjuntor, conexões firmes e teste de funcionamento para modelos elétricos e eletrônicos (como Chuveiro Lorenzetti instalado em Santos, Hydra, Fame e Zagonel).</p>
+          <p>Serviço completo: dimensionamento de bitola e disjuntor, conexões firmes e teste de funcionamento para modelos elétricos e eletrônicos das marcas Lorenzetti, Hydra, Fame e Zagonel.</p>
         </a>
       </article>
     </div>
