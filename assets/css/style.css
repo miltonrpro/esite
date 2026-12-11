@@ -639,6 +639,18 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
 /* Variante sem corte: mostra a imagem inteira (sem o corte cover de 200px).
    Usar só nos cards cujas fotos têm texto embutido nas bordas. */
 .card-servico.card-servico--imagem-inteira img { height: auto; object-fit: contain; }
+
+/* Foto individual fora de grade (ex.: as 3 fotos de troca-resistencia.html):
+   o .card-servico dentro de .servicos sem .grade-cards esticava até a
+   largura do .wrap (~1090px) e a foto quadrada virava um banner gigante
+   (a variante --imagem-inteira mostra a foto inteira, mas o cartão
+   continua largo demais). Limita a ~480px e centraliza, como a figura
+   de 400px do .servico. Só afeta esses cartões: nenhum outro .card-servico
+   do site está dentro de .servicos sem .grade-cards (conferido). */
+.servicos:not(.grade-cards) .card-servico {
+  max-width: 480px;
+  justify-self: center;
+}
 .card-servico figcaption { padding: 10px 16px 0; text-align: left; }
 .card-servico h3 { padding: 12px 16px 0; margin: 0 0 0.4em; text-align: left; }
 .card-servico p { margin: 0; padding: 0 16px 10px; text-align: left; }
@@ -681,9 +693,16 @@ ul.quadro-diferenciais li {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   padding: 16px;
 }
+/* Modificador 2 colunas (2+2) para listas quadro-* com 4 itens, ex.:
+   "Atendimento Rápido" em troca-resistencia.html (3+1 deixava órfão).
+   1 coluna no mobile, como .grade-cards.grade-2col. */
+ul.quadro-porque.grade-2col,
+ul.quadro-diferenciais.grade-2col { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 768px) {
   ul.quadro-porque,
   ul.quadro-diferenciais { grid-template-columns: 1fr; }
+  ul.quadro-porque.grade-2col,
+  ul.quadro-diferenciais.grade-2col { grid-template-columns: 1fr; }
 }
 
 /* Passos numerados do protocolo NBR 5410 / NR-10 */
