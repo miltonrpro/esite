@@ -528,6 +528,13 @@ table {
   font-size: 0.95rem;
 }
 .tabela-rolavel table { min-width: 520px; }
+
+/* No mobile, a min-width de 520px faz a tabela transbordar a tela (~390px)
+   e corta os valores na borda direita. Abaixo de 768px a tabela usa a
+   largura do container (texto quebra de linha); no desktop continua 520px. */
+@media (max-width: 768px) {
+  .tabela-rolavel table { min-width: 0; }
+}
 th, td {
   border: 1px solid var(--borda-clara);
   padding: 10px 12px;
@@ -614,6 +621,7 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
+  align-items: start;
 }
 .card-servico {
   display: flex;
@@ -627,6 +635,10 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
 }
 .card-servico figure { margin: 0; }
 .card-servico img { width: 100%; height: 200px; object-fit: cover; margin: 0; border-radius: 0; }
+
+/* Variante sem corte: mostra a imagem inteira (sem o corte cover de 200px).
+   Usar só nos cards cujas fotos têm texto embutido nas bordas. */
+.card-servico.card-servico--imagem-inteira img { height: auto; object-fit: contain; }
 .card-servico figcaption { padding: 10px 16px 0; text-align: left; }
 .card-servico h3 { padding: 12px 16px 0; margin: 0 0 0.4em; text-align: left; }
 .card-servico p { margin: 0; padding: 0 16px 10px; text-align: left; }
@@ -639,7 +651,7 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
 /* Grade 2x2 da seção Diagnóstico (quadro-disjuntores-dr-dps, 2026-12-11):
    2 colunas no desktop, 1 coluna no mobile. Não altera .grade-cards:
    "Antes e Depois" continua 2 lado a lado e "Serviços" 3 em fileira. */
-.grade-cards.grade-2col { grid-template-columns: repeat(2, 1fr); }
+.grade-cards.grade-2col { grid-template-columns: repeat(2, 1fr); align-items: start; }
 @media (max-width: 768px) {
   .grade-cards.grade-2col { grid-template-columns: 1fr; }
 }
