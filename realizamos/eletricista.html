@@ -362,6 +362,21 @@
   ]
 }
 </script>
+<style>
+/* Legendas alinhadas com a imagem (400px centralizada) — ajuste local; style.css intacto. */
+.servico:not(.card-servico) figcaption { width: 400px; max-width: 100%; margin: 8px auto 0; text-align: left; }
+
+/* Bloco "Atendemos..." com a mesma largura da tabela comparativa (largura total do .wrap). */
+.prose.largura-tabela { max-width: none; padding: 0; }
+/* Especialidades em 3 colunas (5 cards: 3+2, sem orfao), como na pagina do quadro. */
+.quadro-especialidades { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1024px) {
+  .quadro-especialidades { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .quadro-especialidades { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body class="page-servico">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -371,7 +386,7 @@
     <nav class="main-nav" aria-label="Navegação principal">
       <ul>
         <li class="has-submenu">
-          <a href="../realizamos/instalador-ventilador.html" aria-haspopup="true" aria-expanded="false">Serviços</a>
+          <button type="button" class="menu-pai" aria-haspopup="true" aria-expanded="false">Serviços</button>
           <ul class="submenu">
             <li><a href="../realizamos/eletricista.html">Eletricista Residencial</a></li>
             <li><a href="../realizamos/instalador-ventilador.html">Instalador de Ventilador</a></li>
@@ -462,7 +477,7 @@
     </div>
         <div class="prose">
       <h3>Tabela Comparativa — Preços de Referência e Prazos Médios</h3>
-      <p><strong>Valores de referência</strong> para a mão de obra dos serviços mais procurados em Santos. O valor e o prazo exatos são confirmados no orçamento, <strong>informado antes do início do serviço</strong>.</p>
+      <p><strong>Valores de referência</strong> para a mão de obra dos serviços mais procurados em Santos. O valor e o prazo exatos são confirmados no orçamento, <strong>informados antes do início do serviço</strong>.</p>
     </div>
     <div class="tabela-rolavel">
       <table>
@@ -470,17 +485,18 @@
           <tr><th>Serviço</th><th>Preço de referência (mão de obra)</th><th>Prazo médio de execução</th></tr>
         </thead>
         <tbody>
-          <tr><td>Troca de voltagem 220V/110V</td><td>R$ 280 a R$ 500</td><td>Informado antes do início do serviço</td></tr>
+          <tr><td>Troca de voltagem 220V/110V</td><td>R$ 280 a R$ 500</td><td>1 a 2 horas</td></tr>
           <tr><td>Reforma de quadro de disjuntores</td><td>Orçamento com visita técnica de diagnóstico abatida no serviço aprovado</td><td>2 a 5 horas</td></tr>
           <tr><td>Instalação de ventilador de teto</td><td>R$ 160 a R$ 320</td><td>50 minutos a 1 hora e meia</td></tr>
-          <tr><td>Instalação de chuveiro e troca de resistência</td><td>R$ 130 a R$ 180</td><td>Informado antes do início do serviço</td></tr>
-          <tr><td>Ponto de tomada/interruptor e reparos elétricos</td><td>Sob consulta</td><td>Informado antes do início do serviço</td></tr>
+          <tr><td>Instalação de chuveiro e troca de resistência</td><td>R$ 130 a R$ 180</td><td>30 minutos a 1 hora</td></tr>
+          <tr><td>Ponto de tomada/interruptor e reparos elétricos</td><td>Sob consulta</td><td>30 minutos a 1 hora</td></tr>
         </tbody>
       </table>
     </div>
-<div class="prose">
+<div class="prose largura-tabela">
       <p class="bairros">Atendemos no Gonzaga, Boqueirão, Ponta da Praia, Embaré, José Menino, Aparecida, Vila Belmiro, Campo Grande, Encruzilhada e Marapé.</p>
     </div>
+    <p class="cta-centro"><a target="_blank" class="btn btn-whatsapp" href="https://wa.me/5513991746134?text=Ol%C3%A1!%20Encontrei%20seu%20site%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento" rel="noopener">Falar no WhatsApp</a></p>
   </div>
 </section>
 
@@ -488,7 +504,7 @@
   <div class="prose">
     <h2>Por que Contratar o Eletricista Milton Ramos?</h2>
     <p>Procura por um profissional qualificado, pontual e que <strong>resolva o problema na primeira visita</strong>?</p>
-    <ul class="quadrado">
+    <ul class="quadrado quadro-porque">
       <li><strong>Experiência Comprovada:</strong> + de 30 anos de atuação prática prestando <strong>atendimento residencial em Santos</strong>.</li>
       <li><strong>Diagnóstico Transparente:</strong> Avaliação técnica detalhada antes de iniciar qualquer reparo, <strong>sem surpresas no orçamento final</strong>.</li>
       <li><strong>Profissional Treinado:</strong> Uso de instrumentos profissionais para medição de corrente e isolamento, garantindo <strong>total segurança para o seu imóvel</strong>.</li>
@@ -511,7 +527,7 @@
     <p>Para garantir a máxima eficiência e a segurança da sua família, todos os serviços elétricos são executados em <strong>rigorosa conformidade com as normas técnicas da ABNT NBR 5410</strong> (instalações elétricas de baixa tensão).</p>
     <p>O atendimento é realizado com foco total em prevenção de riscos, respeitando rigorosamente as diretrizes da norma regulamentadora NR-10 (Segurança em Instalações e Serviços em Eletricidade).</p>
     <h3>Diferenciais Técnicos:</h3>
-    <ul class="quadrado">
+    <ul class="quadrado quadro-diferenciais">
       <li><strong>Dimensionamento Seguro de Circuitos:</strong> Cálculo preciso de bitolas de cabos e capacidade de disjuntores para chuveiros, ar-condicionado e eletrodomésticos de alta potência, <strong>prevenindo superaquecimento</strong> e quedas repentinas de energia.</li>
       <li><strong>Aterramento Elétrico e Proteção (DR/DPS):</strong> Instalação e revisão de dispositivos de proteção <strong>contra choques elétricos e surtos</strong> causados por descargas atmosféricas.</li>
       <li><strong>Diagnóstico com Instrumentação Profissional:</strong> Identificação precisa de fuga de corrente, curto-circuito e oscilações de voltagem utilizando <strong>equipamentos calibrados de medição</strong>.</li>
@@ -523,16 +539,30 @@
   <div class="prose">
     <h2>Especialidades Técnicas em Instalações Residenciais</h2>
     <p>Além dos serviços mais procurados, atendemos as especialidades que <strong>protegem a instalação elétrica da sua casa</strong> no longo prazo, sempre dentro da ABNT NBR 5410 e da NR-10:</p>
-    <h3>Modernização de Quadros de Distribuição</h3>
-    <p>Substituímos quadros antigos por <strong>quadros novos com disjuntores termomagnéticos</strong>, identificação de cada circuito e espaço para os dispositivos de proteção DR e DPS. A substituição ou reorganização completa de um quadro residencial costuma levar <strong>entre 2 e 5 horas</strong>, a depender do número de circuitos e do estado da fiação existente. Em imóveis do litoral, a oxidação provocada pela maresia é uma das causas mais comuns de mau contato e aquecimento no quadro.</p>
-    <h3>Instalação de Interruptor Diferencial Residual (DR)</h3>
-    <p>O DR desliga o circuito ao detectar uma fuga de corrente, <strong>protegendo as pessoas contra choques elétricos</strong>. A NBR 5410 exige o DR em circuitos de áreas molhadas, como banheiros, cozinhas e áreas externas, e ele é indispensável em instalações antigas que ainda não contam com essa proteção.</p>
-    <h3>Dispositivos contra Surtos (DPS)</h3>
-    <p>O DPS <strong>desvia para o aterramento os surtos de tensão</strong> provocados por descargas atmosféricas e oscilações da rede, protegendo geladeiras, televisores, computadores e outros eletrodomésticos. Em Santos, onde as tempestades de verão são frequentes, o DPS é parte essencial da proteção da instalação.</p>
-    <h3>Aterramento conforme a NBR 5410</h3>
-    <p>Instalamos e revisamos o sistema de aterramento — hastes, condutores e conexões — que protege pessoas e equipamentos e é condição para o <strong>funcionamento correto do DR e do DPS</strong>. A verificação é feita com instrumentos de medição, e as conexões são revisadas periodicamente porque a maresia corrói os pontos de contato com o tempo.</p>
-    <h3>Circuitos Individuais Protegidos para Ar-Condicionado</h3>
-    <p>Cada aparelho de ar-condicionado recebe um circuito próprio, com <strong>bitola de cabo e disjuntor dimensionados</strong> para a potência do equipamento, evitando sobrecarga no quadro e quedas de energia. O circuito dedicado é o padrão para splits e recomendado para qualquer aparelho de alta potência ligado por longos períodos.</p>
+  </div>
+  <div class="wrap">
+    <div class="quadro-especialidades">
+      <article class="quadro-especialidade">
+        <h3>Modernização de Quadros de Distribuição</h3>
+        <p>Substituímos quadros antigos por <strong>quadros novos com disjuntores termomagnéticos</strong>, identificação de cada circuito e espaço para os dispositivos de proteção DR e DPS. A substituição ou reorganização completa de um quadro residencial costuma levar <strong>entre 2 e 5 horas</strong>, a depender do número de circuitos e do estado da fiação existente. Em imóveis do litoral, a oxidação provocada pela maresia é uma das causas mais comuns de mau contato e aquecimento no quadro.</p>
+      </article>
+      <article class="quadro-especialidade">
+        <h3>Instalação de Interruptor Diferencial Residual (DR)</h3>
+        <p>O DR desliga o circuito ao detectar uma fuga de corrente, <strong>protegendo as pessoas contra choques elétricos</strong>. A NBR 5410 exige o DR em circuitos de áreas molhadas, como banheiros, cozinhas e áreas externas, e ele é indispensável em instalações antigas que ainda não contam com essa proteção.</p>
+      </article>
+      <article class="quadro-especialidade">
+        <h3>Dispositivos contra Surtos (DPS)</h3>
+        <p>O DPS <strong>desvia para o aterramento os surtos de tensão</strong> provocados por descargas atmosféricas e oscilações da rede, protegendo geladeiras, televisores, computadores e outros eletrodomésticos. Em Santos, onde as tempestades de verão são frequentes, o DPS é parte essencial da proteção da instalação.</p>
+      </article>
+      <article class="quadro-especialidade">
+        <h3>Aterramento conforme a NBR 5410</h3>
+        <p>Instalamos e revisamos o sistema de aterramento — hastes, condutores e conexões — que protege pessoas e equipamentos e é condição para o <strong>funcionamento correto do DR e do DPS</strong>. A verificação é feita com instrumentos de medição, e as conexões são revisadas periodicamente porque a maresia corrói os pontos de contato com o tempo.</p>
+      </article>
+      <article class="quadro-especialidade">
+        <h3>Circuitos Individuais Protegidos para Ar-Condicionado</h3>
+        <p>Cada aparelho de ar-condicionado recebe um circuito próprio, com <strong>bitola de cabo e disjuntor dimensionados</strong> para a potência do equipamento, evitando sobrecarga no quadro e quedas de energia. O circuito dedicado é o padrão para splits e recomendado para qualquer aparelho de alta potência ligado por longos períodos.</p>
+      </article>
+    </div>
   </div>
 </section>
 
