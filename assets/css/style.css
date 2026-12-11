@@ -329,6 +329,20 @@ ul.quadrado li::marker { color: var(--azul); }
 .main-nav a:hover,
 .main-nav a:focus-visible { background: rgba(255, 255, 255, 0.14); }
 
+.main-nav .menu-pai {
+  background: transparent;
+  border: 0;
+  color: var(--branco);
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+}
+.main-nav .menu-pai:hover,
+.main-nav .menu-pai:focus-visible { background: rgba(255, 255, 255, 0.14); }
+
 /* Submenu "Serviços" — abre no hover/foco, sem JavaScript (K-17) */
 .main-nav .has-submenu { position: relative; }
 .main-nav .submenu {
@@ -349,14 +363,16 @@ ul.quadrado li::marker { color: var(--azul); }
    não reabre o painel enquanto o mouse continua sobre o link; o mouseleave remove. */
 
 /* Seta do submenu "Serviços" + abertura por clique (mobile/touch) */
-.main-nav .has-submenu > a::after {
+.main-nav .has-submenu > a::after,
+.main-nav .has-submenu > button::after {
   content: "▼";
   font-size: 0.65em;
   margin-left: 6px;
   display: inline-block;
   transition: transform 0.2s;
 }
-.main-nav .has-submenu.aberto > a::after { transform: rotate(180deg); }
+.main-nav .has-submenu.aberto > a::after,
+.main-nav .has-submenu.aberto > button::after { transform: rotate(180deg); }
 .main-nav .has-submenu.aberto .submenu { display: block; }
 .main-nav .submenu a {
   color: var(--tinta);
