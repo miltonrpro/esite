@@ -1,6 +1,9 @@
 /* Menu "Serviços": clique abre/fecha o dropdown (essencial para mobile/touch).
    Sem o clique, o link levaria para a página do ventilador; com JS, o clique
-   alterna o submenu e o link-pai vira apenas o gatilho do dropdown. */
+   alterna o submenu e o link-pai vira apenas o gatilho do dropdown.
+   Ao fechar pelo clique, .fechado bloqueia o :hover/:focus-within do CSS
+   (que manteria o painel visível com o mouse sobre o link) e o blur() tira o
+   foco do link; o mouseleave e a reabertura removem .fechado. */
 (function () {
   var item = document.querySelector('.main-nav .has-submenu');
   if (!item) return;
@@ -16,6 +19,16 @@
     e.preventDefault();
     var aberto = item.classList.toggle('aberto');
     link.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    if (aberto) {
+      item.classList.remove('fechado');
+    } else {
+      item.classList.add('fechado');
+      link.blur();
+    }
+  });
+
+  item.addEventListener('mouseleave', function () {
+    item.classList.remove('fechado');
   });
 
   document.addEventListener('click', function (e) {
