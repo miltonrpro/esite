@@ -342,6 +342,17 @@ ul.quadrado li::marker { color: var(--azul); }
 }
 .main-nav .has-submenu:hover .submenu,
 .main-nav .has-submenu:focus-within .submenu { display: block; }
+
+/* Seta do submenu "Serviços" + abertura por clique (mobile/touch) */
+.main-nav .has-submenu > a::after {
+  content: "▼";
+  font-size: 0.65em;
+  margin-left: 6px;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.main-nav .has-submenu.aberto > a::after { transform: rotate(180deg); }
+.main-nav .has-submenu.aberto .submenu { display: block; }
 .main-nav .submenu a {
   color: var(--tinta);
   display: block;
@@ -788,7 +799,7 @@ details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
 .site-footer a { color: var(--branco); }
 .site-footer p { margin-bottom: 0.7em; }
 
-/* Logo do rodapé: quadrado amarelo com "E" preto + nome em negrito */
+/* Logo do rodapé: imagem do logotipo (fundo transparente) */
 .logo-rodape {
   display: flex;
   align-items: center;
@@ -797,19 +808,7 @@ details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
   font-size: 1.05rem;
   margin-bottom: 12px;
 }
-.logo-rodape .logo-e {
-  background: var(--amarelo-logo);
-  color: var(--tinta);
-  width: 44px;
-  height: 44px;
-  border-radius: 8px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.5rem;
-  font-weight: 700;
-  flex: none;
-}
+.logo-rodape img { width: 220px; max-width: 100%; height: auto; display: block; }
 
 .links-uteis { list-style: none; margin: 0; padding: 0; }
 .links-uteis li { margin-bottom: 8px; }
