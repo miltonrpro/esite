@@ -595,6 +595,116 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
 /* Botão CTA centralizado (quadro-disjuntores-dr-dps, 2026-12-11) */
 .cta-centro { text-align: center; }
 
+/* Grade 2x2 da seção Diagnóstico (quadro-disjuntores-dr-dps, 2026-12-11):
+   2 colunas no desktop, 1 coluna no mobile. Não altera .grade-cards:
+   "Antes e Depois" continua 2 lado a lado e "Serviços" 3 em fileira. */
+.grade-cards.grade-2col { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 768px) {
+  .grade-cards.grade-2col { grid-template-columns: 1fr; }
+}
+
+/* Espaço antes da Tabela Comparativa (mesma seção de Antes e Depois) */
+.prose h3.titulo-tabela { margin-top: 48px; }
+@media (max-width: 768px) {
+  .prose h3.titulo-tabela { margin-top: 32px; }
+}
+
+/* Cards leves: "Por que Contratar" e "Diferenciais Técnicos" */
+ul.quadro-porque,
+ul.quadro-diferenciais {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.1em;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+ul.quadro-porque li,
+ul.quadro-diferenciais li {
+  margin: 0;
+  background: var(--branco);
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--raio);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+}
+@media (max-width: 768px) {
+  ul.quadro-porque,
+  ul.quadro-diferenciais { grid-template-columns: 1fr; }
+}
+
+/* Passos numerados do protocolo NBR 5410 / NR-10 */
+ul.quadro-passos {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.1em;
+  counter-reset: quadro-passo;
+}
+ul.quadro-passos li {
+  counter-increment: quadro-passo;
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 0.9em;
+  min-height: 32px;
+}
+ul.quadro-passos li::before {
+  content: counter(quadro-passo);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--branco);
+  background: var(--azul);
+  border-radius: 50%;
+}
+
+/* Cards das Especialidades Técnicas */
+.quadro-especialidades {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 0 0 1.1em;
+}
+.quadro-especialidade {
+  background: var(--branco);
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--raio);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+}
+.quadro-especialidade h3 { margin-top: 0; }
+.quadro-especialidade p { margin-bottom: 0; }
+@media (max-width: 768px) {
+  .quadro-especialidades { grid-template-columns: 1fr; }
+}
+
+/* FAQ em acordeão nativo (quadro-disjuntores-dr-dps, 2026-12-11):
+   <details> sem JS; o primeiro item nasce aberto (atributo open). */
+details.faq-item { margin-bottom: 1.4em; }
+details.faq-item:last-child { margin-bottom: 0; }
+details.faq-item .faq-resposta { margin-bottom: 0; }
+details.faq-item summary.faq-pergunta {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+details.faq-item summary.faq-pergunta::-webkit-details-marker { display: none; }
+details.faq-item summary.faq-pergunta::after {
+  content: "+";
+  flex: 0 0 auto;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--azul);
+}
+details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
+
 /* Avaliação do Google sem foto (quadro-disjuntores-dr-dps, 2026-12-11):
    estrelas e data da avaliação dentro do depoimento */
 .depoimento .estrelas {
