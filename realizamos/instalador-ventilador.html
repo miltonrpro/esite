@@ -352,6 +352,10 @@
   ]
 }
 </script>
+<style>
+/* Legendas alinhadas com a imagem (400px centralizada) — ajuste local; style.css intacto. */
+.servico:not(.card-servico) figcaption { width: 400px; max-width: 100%; margin: 8px auto 0; text-align: left; }
+</style>
 </head>
 <body class="page-servico">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -361,7 +365,7 @@
     <nav class="main-nav" aria-label="Navegação principal">
       <ul>
         <li class="has-submenu">
-          <a href="../realizamos/instalador-ventilador.html" aria-haspopup="true" aria-expanded="false">Serviços</a>
+          <button type="button" class="menu-pai" aria-haspopup="true" aria-expanded="false">Serviços</button>
           <ul class="submenu">
             <li><a href="../realizamos/eletricista.html">Eletricista Residencial</a></li>
             <li><a href="../realizamos/instalador-ventilador.html">Instalador de Ventilador</a></li>
