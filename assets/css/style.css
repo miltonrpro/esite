@@ -381,6 +381,52 @@ ul.quadrado li::marker { color: var(--azul); }
 }
 .main-nav .submenu a:hover { background: var(--cinza-hover); }
 
+/* Hambúrguer no celular, só na index (modelo aprovado pelo Milton 2026-12-12):
+   barra azul, logotipo e itens atuais; no desktop nada muda. */
+.menu-hamburguer { display: none; }
+@media (max-width: 768px) {
+  .site-header--inicial .header-inner { flex-wrap: wrap; padding: 10px 16px; }
+  .site-header--inicial .menu-hamburguer {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 8px;
+    color: var(--branco);
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .site-header--inicial .main-nav { display: none; flex-basis: 100%; }
+  .site-header--inicial.menu-aberto .main-nav { display: block; }
+  .site-header--inicial .main-nav > ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 8px 0 4px;
+  }
+  .site-header--inicial .main-nav > ul > li > a,
+  .site-header--inicial .main-nav .menu-pai {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    font-size: 1rem;
+  }
+  /* Submenu de Serviços dentro do painel, recuado (não flutua) */
+  .site-header--inicial .main-nav .submenu {
+    position: static;
+    min-width: 0;
+    margin: 2px 0 6px 12px;
+    box-shadow: none;
+  }
+  .site-header--inicial .main-nav .submenu a { padding: 10px 12px; }
+}
+
 /* --------------------------------------------------------------------- Hero */
 /* Hero azul (página de serviço): faixa sólida, tudo centralizado, sem foto */
 .hero {
