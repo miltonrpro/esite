@@ -719,6 +719,33 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   font-size: 0.95rem;
 }
 
+/* Depoimentos da index iguais aos do Gonzaga (decisão do Milton 2026-12-12):
+   cards compactos com avatar 64px; escopo só na index. */
+.depoimentos-inicial .depoimentos-intro { text-align: center; }
+.depoimentos-inicial .depoimentos .depoimento {
+  background: var(--branco);
+  border: 1px solid var(--borda-clara);
+  border-radius: var(--raio);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 24px 20px;
+}
+.depoimentos-inicial .depoimento .avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 12px;
+}
+.depoimentos-inicial .depoimento .estrelas { margin: 0 0 10px; }
+.depoimentos-inicial .depoimento cite { display: block; margin-top: 12px; }
+.depoimentos-inicial .depoimento .origem {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--texto-suave);
+}
+
 /* Cards de imagem (página quadro-disjuntores-dr-dps, 2026-12-11):
    grade responsiva + artigo como cartão: imagem no topo, título e
    descrição dentro do cartão. Só as seções dessa página usam as classes. */
