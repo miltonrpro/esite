@@ -801,6 +801,29 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
   .section.faixa-res { padding: 28px 0; }
 }
 
+/* Seções azuis da index (decisão do Milton 2026-12-12): fundo no azul
+   padrão da página (--azul-hero, o mesmo da hero e da faixa do piloto)
+   em "Atendimento com Segurança e Transparência" e "Quem Será o
+   Responsável Técnico pelo Atendimento?"; texto branco, respiro interno
+   como o das faixas do piloto e margem inferior no ritmo das seções.
+   Escopo só na index (.secao-azul-inicial). */
+.section.secao-azul-inicial {
+  background-color: var(--azul-hero);
+  color: var(--branco);
+  padding: 36px 0;
+  margin-bottom: var(--espaco-secao);
+}
+.secao-azul-inicial h2 { color: var(--branco); }
+.secao-azul-inicial ul.quadrado li::marker { color: var(--amarelo-estrela); }
+.secao-azul-inicial a { color: #ffd147; }
+.secao-azul-inicial :focus-visible { outline-color: var(--branco); }
+@media (min-width: 768px) {
+  .section.secao-azul-inicial { padding: 48px 0; }
+}
+@media (max-width: 480px) {
+  .section.secao-azul-inicial { padding: 28px 0; }
+}
+
 /* Cards de imagem (página quadro-disjuntores-dr-dps, 2026-12-11):
    grade responsiva + artigo como cartão: imagem no topo, título e
    descrição dentro do cartão. Só as seções dessa página usam as classes. */
