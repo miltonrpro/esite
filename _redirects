@@ -2,6 +2,7 @@
 # _redirects
 # Mapeamento completo das 55 URLs 404 (GSC) x sitemap.xml ativo
 # Revisado em 2026-12-14 (auditoria de cobertura, destinos e intencao de busca)
+# + 11 redirecionamentos de /realizamos/<bairro> para /bairros/<bairro>
 #
 # - 28 URLs com redirecionamento 301 (destinos verificados em site-es/sitemap.xml)
 #   = 30 linhas de regra, pois 2 origens com acentos/cedilha tem tambem
@@ -12,9 +13,22 @@
 # Arquivo de texto puro (UTF-8, sem BOM), sem extensao, na raiz do build.
 # ==============================================================================
 
+# --- /bairros: paginas de bairro movidas de /realizamos (11 URLs -> 301) ---
+/realizamos/aparecida /bairros/aparecida 301
+/realizamos/boqueirao /bairros/boqueirao 301
+/realizamos/campo-grande /bairros/campo-grande 301
+/realizamos/embare /bairros/embare 301
+/realizamos/encruzilhada /bairros/encruzilhada 301
+/realizamos/gonzaga /bairros/gonzaga 301
+/realizamos/jose-menino /bairros/jose-menino 301
+/realizamos/eletricista-marape-santos-sp-orcamento-em-15-min /bairros/marape 301
+/realizamos/pompeia /bairros/pompeia 301
+/realizamos/ponta-da-praia /bairros/ponta-da-praia 301
+/realizamos/vila-belmiro /bairros/vila-belmiro 301
+
 # --- /realizamos (1 URL -> 301) ---
-/realizamos/eletricista-no-boqueirão-santos-sp-orçamento-em-15-min /realizamos/boqueirao 301
-/realizamos/eletricista-no-boqueir%C3%A3o-santos-sp-or%C3%A7amento-em-15-min /realizamos/boqueirao 301
+/realizamos/eletricista-no-boqueirão-santos-sp-orçamento-em-15-min /bairros/boqueirao 301
+/realizamos/eletricista-no-boqueir%C3%A3o-santos-sp-or%C3%A7amento-em-15-min /bairros/boqueirao 301
 
 # --- /blog/carro-eletrico (3 URLs -> 301 | 4 descontinuadas) ---
 /blog/carro-eletrico/qual-disjuntor-e-cabeamento-para-carregador-veicular /blog/carro-eletrico/qual-disjuntor-e-cabos-usar-para-carregador-veicular 301
