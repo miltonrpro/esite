@@ -1016,6 +1016,7 @@ details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
 .faixa-escura h2 { color: var(--branco); text-align: center; }
 .faixa-escura .prose { text-align: left; }
 .faixa-escura ul.quadrado li::marker { color: var(--amarelo-estrela); }
+.faixa-escura .prose a { color: var(--branco); text-decoration: underline; text-underline-offset: 2px; }
 
 /* Cartão do widget de WhatsApp dentro da faixa escura */
 .widget-whatsapp {
