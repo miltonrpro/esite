@@ -759,6 +759,12 @@ tbody tr:nth-child(even) { background-color: var(--cinza-zebra); }
 .faixa-res p { margin: 0 0 12px; }
 .faixa-res p:last-child { margin-bottom: 0; }
 .faixa-res--azul :focus-visible { outline-color: var(--branco); }
+.bairros-res a {
+  color: #ffd147;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .bairros-res {
   background-color: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.16);
