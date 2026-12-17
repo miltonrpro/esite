@@ -57,7 +57,8 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../index.html"><picture><source type="image/webp" srcset="../assets/img/inicio/logo-eletricista-transparente.webp"><img src="../assets/img/inicio/logo-eletricista-transparente.png" alt="Eletricista em Santos" width="440" height="88" decoding="async"></picture></a>
-    <nav class="main-nav" aria-label="Navegação principal">
+    <button type="button" class="menu-hamburguer" aria-controls="navegacao-principal" aria-expanded="false" aria-label="Abrir menu de navegação">☰</button>
+    <nav class="main-nav" id="navegacao-principal" aria-label="Navegação principal">
       <ul>
         <li class="has-submenu">
           <button type="button" class="menu-pai" aria-haspopup="true" aria-expanded="false">Serviços</button>
@@ -74,6 +75,7 @@
       </ul>
     </nav>
   </div>
+  <noscript><style>@media (max-width: 768px) { .site-header .main-nav { display: block; } .site-header .menu-hamburguer { display: none; } }</style></noscript>
 </header>
 <main id="conteudo">
 
