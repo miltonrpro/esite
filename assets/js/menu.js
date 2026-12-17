@@ -72,3 +72,13 @@
     if (e.key === 'Escape') fechar();
   });
 })();
+
+/* GA4: clique no WhatsApp como evento-chave (clique_whatsapp, 2026-12-17) */
+document.addEventListener('click', function (e) {
+  var link = e.target.closest('a[href*="wa.me"]');
+  if (!link || typeof gtag !== 'function') return;
+  gtag('event', 'clique_whatsapp', {
+    pagina: window.location.pathname,
+    texto_link: (link.textContent || '').trim().slice(0, 60)
+  });
+});
