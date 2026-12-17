@@ -40,10 +40,10 @@
   });
 })();
 
-/* Hambúrguer no celular (só nas páginas com .menu-hamburguer, hoje a index):
+/* Hambúrguer no celular (todas as páginas, desde 2026-12-17):
    abre/fecha o painel do menu; fecha ao tocar fora, no Escape ou num link. */
 (function () {
-  var cabecalho = document.querySelector('.site-header--inicial');
+  var cabecalho = document.querySelector('.site-header');
   if (!cabecalho) return;
   var botao = cabecalho.querySelector('.menu-hamburguer');
   if (!botao) return;
