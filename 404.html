@@ -13,7 +13,8 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/"><picture><source type="image/webp" srcset="/assets/img/inicio/logo-eletricista-transparente.webp"><img src="/assets/img/inicio/logo-eletricista-transparente.png" alt="Eletricista em Santos" width="440" height="88" decoding="async"></picture></a>
-    <nav class="main-nav" aria-label="Navegação principal">
+    <button type="button" class="menu-hamburguer" aria-controls="navegacao-principal" aria-expanded="false" aria-label="Abrir menu de navegação">☰</button>
+    <nav class="main-nav" id="navegacao-principal" aria-label="Navegação principal">
       <ul>
         <li><a href="/realizamos/eletricista">Eletricista Residencial</a></li>
         <li><a href="/blog/">Blog</a></li>
@@ -21,6 +22,7 @@
       </ul>
     </nav>
   </div>
+  <noscript><style>@media (max-width: 768px) { .site-header .main-nav { display: block; } .site-header .menu-hamburguer { display: none; } }</style></noscript>
 </header>
 <main id="conteudo">
 <section class="section">
@@ -56,5 +58,6 @@
   </div>
   <p class="copyright">© 2026 Eletricista Santos. Todos os direitos reservados.</p>
 </footer>
+  <script src="/assets/js/menu.js" defer></script>
 </body>
 </html>
