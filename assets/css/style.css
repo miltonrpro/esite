@@ -1009,7 +1009,7 @@ details.faq-item[open] summary.faq-pergunta::after { content: "–"; }
 
 /* ------------------------------------------- Faixa escura "Como Contratar" */
 .faixa-escura {
-  background-color: var(--azul-faixa);
+  background-color: var(--azul-hero);
   color: var(--branco);
   padding: var(--espaco-secao) 0;
 }
